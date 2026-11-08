@@ -1,0 +1,1 @@
+Welcome to the SPACE-EXPLORER-APP-FOR-KNOWLEDGE wiki!
